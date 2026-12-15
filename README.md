@@ -22,7 +22,7 @@ I'm a 2026 Electronics and Communication Engineering graduate from Bishop Jerome
 ### 1. AeroCast – Machine Learning-Based Air Quality Forecasting Platform
 
 
-- Developed a machine learning-based platform to forecast next-hour (t+1) PM2.5 concentrations across 12 Beijing air-quality monitoring stations.
+- Developed a machine learning-based platform to forecast next-hour PM2.5 concentrations across 12 Beijing air-quality monitoring stations.
 - Performed data preprocessing and feature engineering, transforming 49 raw columns into 75 engineered features.
 - Selected 30 relevant features using SelectKBest.
 - Implemented an ExtraTreesRegressor model with 100 trees.
